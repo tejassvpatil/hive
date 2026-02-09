@@ -782,7 +782,7 @@ echo ""
 # Show configured provider
 if [ -n "$SELECTED_PROVIDER_ID" ]; then
     SELECTED_MODEL="$(get_default_model "$SELECTED_PROVIDER_ID")"
-    echo -e "${BOLD}Default LLM:${NC}"
+    echo -e "${BOLD}Configured LLM:${NC}"
     echo -e "  ${CYAN}$SELECTED_PROVIDER_ID${NC} → ${DIM}$SELECTED_MODEL${NC}"
     echo ""
 fi
